@@ -1,0 +1,11 @@
+{
+  "Description": "Registration sphere between fsaverage and the week-42 template, with 40962 vertices (fsaverage's 41k density); its GIFTI metadata names it lh.sphere.reg.dHCP42 or rh.sphere.reg.dHCP42. Formerly desc-reg, as sMRIPrep names FreeSurfer's sphere.reg files (space-fsaverage_desc-reg_sphere). Not a file of the dHCP authors: the same bytes as nibabies/data/atlases/mcribs/lh.sphere.reg.dHCP42.surf.gii (rh for the right hemisphere) of NiBabies (https://github.com/nipreps/nibabies, commit af0138a0a6, nipreps/nibabies#301, 2023-06-15): fsaverage6, through the sphere.reg2 of M-CRIB-S, registered to the week-42 sphere. How the registration was done is not documented. NiBabies' authors release it under CC BY 4.0, as the rest of the template.",
+  "Authors": [
+    "Goncalves M",
+    "Markiewicz CJ",
+    "Esteban O",
+    "Feczko E",
+    "Poldrack RA",
+    "Fair DA"
+  ]
+}
