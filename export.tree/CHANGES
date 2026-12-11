@@ -1,0 +1,12 @@
+2.0.0 2026-12-11
+  - File names follow TemplateFlow 2.0 (BIDS 1.11.0): 56 files renamed. .renames.tsv
+    lists the former names, which the TemplateFlow client serves, with a warning,
+    until its version 27.0.
+  - template_description.json: BIDSVersion 1.11.0, TemplateFlowVersion 2.0.0.
+  - Licenses: License CC-BY-4.0 (was 'CC BY 4.0'); LICENSE starts with its
+    SPDX-License-Identifier line.
+  - template_description.json: cohort, Authors corrected.
+  - New files: README.md,
+    cohort-42/tpl-dhcpAsym_cohort-42_hemi-L_space-fsaverage_den-41k_sphere.json,
+    cohort-42/tpl-dhcpAsym_cohort-42_hemi-R_space-fsaverage_den-41k_sphere.json,
+    tpl-dhcpAsym_cohorts.json, tpl-dhcpAsym_cohorts.tsv.
